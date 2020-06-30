@@ -90,3 +90,8 @@ To reduce the cognitive load on the user we decided on using different entry poi
 
 # Week 5 - testing
 Now that our website was functioning quite nicely, we still had to test our work. Sadly, the people we were supposed to test with were not available during the last week of the project. Ofcourse we did run through the flow using a screenreader ourselves and found some interesting points to adress. Some elements weren't tab-able and others were that we didn't intend them to. 
+
+We also added Aria labels to elements that were otherwise quite confusing, and cleaned up the flow for screen-readers and keyboard navigation in general.
+
+# Final presentation
+During our final presentation we showed all that we had done in the past 5 weeks, including the design challenge, our main goals and our prototype. I think it's safe to say the work was quite well received and our stakeholders from Q42 and the rijksmuseum seemed quite pleased!
