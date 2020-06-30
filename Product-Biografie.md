@@ -1,4 +1,4 @@
-# Week 1
+# Week 1 - research
 
 ## Assess current situation
 In order to start our project, we would have to identify issues with the current ticketflow, which is what we did starting in week 1.
@@ -41,3 +41,10 @@ Disney uses a lot of color to convey information. This could be quite efficient 
 The Efteling uses a logical flow by allowing the user to select the amount of tickets first and then the date on which they wish to visit. Because these are displayed on the same page they allow for easy adjustment if a date/ticket combination isn't available but comes with the downside that it doesn't adhere to the "one primary action per screen" principle. 
 
 They also use a nice example of progessive disclosure, showing the times once you select a date and only allowing you to select tickets for <4 year olds when you have selected adult tickets!
+
+# week 2 - first working prototype
+Using our wireframes and the feedback provided by our employer Q42, we set off and built the first working prototype of our ticketflow. During this time we set up how the different screens are arranged and created a basic style template. 
+
+Our first homescreen
+![first homescreen](https://user-images.githubusercontent.com/43336468/82735265-a7ec0a80-9d20-11ea-988b-e10be4c1fec8.png)
+
