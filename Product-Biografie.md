@@ -69,4 +69,24 @@ During this time i also experimented with autofocussing the user onto a certain 
 Our flow also evolved during this week, to something more alike to what we ended up with. We removed our age selector, put the datepicker on one screen and split up the ticket selection for regular and discounted tickets.
 
 # Week 4 - The big ticket
+This week was arguably the most important, i looked at different ways of implementing a natural language processing datepicker. Q42 recommended me momentJS, which does amazing things with date calculations but didn't quite fit the bill for our usecase. 
 
+### ChronoJS
+After some more research i ended up finding ChronoJS. ChronoJS is a natural language parsing datepicker wrapped up in a nice NPM package. It did exactly what we needed it to do!
+
+![newdatepicker](https://user-images.githubusercontent.com/43336468/85734677-79859480-b6fd-11ea-92a3-c39cf0e2f214.png)
+
+Using our newfound power we created a text field which accepts flexible date inputs, the user is able to enter "today, tomorrrow, next week, etc" and chrono will output an actual date. 
+
+To make ChronoJS work in dutch i had to write some filters of my own, and couple these to existing phrases/inputs, which was quite easy to do!
+
+### Tour selection
+We had quite an interesting discussion with Q42 and our teacher Vasillis about whether you want to allow the user to select how many people want to follow a certain tour. Q42's argument being that the usecase is such a small percentage it's not worth looking at, but we (stubborn as we are) stuck to our ways and decided to keep it in for testing.
+
+### Funnels
+To reduce the cognitive load on the user we decided on using different entry points/funnels in our flow. This means that when a user enters the flow from for example a tour page, the tour is already filled in, saving the user one screen/action.
+
+![tour](https://user-images.githubusercontent.com/43436118/86119658-2a5fab00-bad3-11ea-99e0-ecacf0f05819.PNG)
+
+# Week 5 - testing
+Now that our website was functioning quite nicely, we still had to test our work. Sadly, the people we were supposed to test with were not available during the last week of the project. Ofcourse we did run through the flow using a screenreader ourselves and found some interesting points to adress. Some elements weren't tab-able and others were that we didn't intend them to. 
