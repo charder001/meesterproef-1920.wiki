@@ -57,3 +57,9 @@ Our first homescreen using the styling we had set up.
 ![first homescreen](https://user-images.githubusercontent.com/43336468/82735265-a7ec0a80-9d20-11ea-988b-e10be4c1fec8.png)
 
 # Week 3 - Expanding on the foundations
+During the third week i spent most of my time expanding on what we already had, while Lars was working on his version of an accessible datepicker. 
+
+One of the ways i expanded on what we already had was adding the w3 accessible datepicker
+![w3datepicker](![picker](https://user-images.githubusercontent.com/43436118/86117859-123a5c80-bad0-11ea-8b89-49c969ad9d64.PNG))
+
+Adding the w3 accessible datepicker was a huge step forward for us, we figured if something good already exists, why try to reinvent the wheel.
