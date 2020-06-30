@@ -56,3 +56,4 @@ We tried out filtering ticket options based on age, but ended up scrapping this 
 Our first homescreen using the styling we had set up.
 ![first homescreen](https://user-images.githubusercontent.com/43336468/82735265-a7ec0a80-9d20-11ea-988b-e10be4c1fec8.png)
 
+# Week 3 - Expanding on the foundations
