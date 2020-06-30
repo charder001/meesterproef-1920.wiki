@@ -45,6 +45,14 @@ They also use a nice example of progessive disclosure, showing the times once yo
 # week 2 - first working prototype
 Using our wireframes and the feedback provided by our employer Q42, we set off and built the first working prototype of our ticketflow. During this time we set up how the different screens are arranged and created a basic style template. 
 
+Our first flow
+![flow](https://user-images.githubusercontent.com/43436118/86116874-6e03e600-bace-11ea-9b36-85376546c6a1.PNG)
+
+
+![age selector](![iteratie-leeftijd](https://user-images.githubusercontent.com/43436118/86116901-76f4b780-bace-11ea-89ec-fe8daf8e340b.PNG))
+We tried out filtering ticket options based on age, but ended up scrapping this because there would be too many exceptions.
+
+
 Our first homescreen
 ![first homescreen](https://user-images.githubusercontent.com/43336468/82735265-a7ec0a80-9d20-11ea-988b-e10be4c1fec8.png)
 
