@@ -15,6 +15,12 @@ Some of the key issues and things we will tackle during our project:
 ## Competition analysis
 After assessing the current situation we started a competition analysis, which means we looked at what competing websites we're doing in regard to the ticketflow. Using this technique we are able to identify do's and dont's we will be able to apply in our own project. Under this paragraphy you will find some examples of our competition analysis.
 
+
+### Stedelijk museum
+![Stedelijk museum](https://user-images.githubusercontent.com/43336468/82891193-9f2c4c00-9f4d-11ea-84fd-36fc8d83232d.png)
+
+Stedelijk tries to convey a more minimalist approach to the ticket flow, which just ends up being terrible to people using a screen reader, by showing way too many options. Imagine having to go through this..
+
 ### Walibi
 ![Walibi](https://user-images.githubusercontent.com/43336468/82891190-9dfb1f00-9f4d-11ea-899e-2f0ab73a5890.png)
 
