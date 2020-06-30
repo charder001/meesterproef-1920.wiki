@@ -49,7 +49,7 @@ Our first flow
 ![flow](https://user-images.githubusercontent.com/43436118/86116874-6e03e600-bace-11ea-9b36-85376546c6a1.PNG)
 
 
-![age selector](![iteratie-leeftijd](https://user-images.githubusercontent.com/43436118/86116901-76f4b780-bace-11ea-89ec-fe8daf8e340b.PNG))
+![iteratie-leeftijd](https://user-images.githubusercontent.com/43436118/86116901-76f4b780-bace-11ea-89ec-fe8daf8e340b.PNG)
 We tried out filtering ticket options based on age, but ended up scrapping this because there would be too many exceptions.
 
 
