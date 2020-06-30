@@ -53,6 +53,6 @@ As you can see, we tried to seperate the datepicker into different screens, whic
 We tried out filtering ticket options based on age, but ended up scrapping this because there would be too many exceptions.
 
 
-Our first homescreen
+Our first homescreen using the styling we had set up.
 ![first homescreen](https://user-images.githubusercontent.com/43336468/82735265-a7ec0a80-9d20-11ea-988b-e10be4c1fec8.png)
 
