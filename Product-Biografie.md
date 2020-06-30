@@ -66,5 +66,7 @@ Adding the w3 accessible datepicker was a huge step forward for us, we figured i
 
 During this time i also experimented with autofocussing the user onto a certain part in the page, usually the next step in the flow. Although Q42 wasn't that excited, because they found it too confusing and lacking in context. my teacher Vasillis found it to be quite an interesting idea and convinced me to keep it in for testing.
 
-# Week 4
+Our flow also evolved during this week, to something more alike to what we ended up with. We removed our age selector, put the datepicker on one screen and split up the ticket selection for regular and discounted tickets.
+
+# Week 4 - The big ticket
 
