@@ -64,3 +64,7 @@ One of the ways i expanded on what we already had was adding the w3 accessible d
 
 Adding the w3 accessible datepicker was a huge step forward for us, we figured if something good already exists, why try to reinvent the wheel. The reason this datepicker works so well is that it is fully useable with a keyboard, features excellent roll-over and skip to next/previous month/year buttons. It also features Aria labels to aid screen-reader users. This will not be our only datepicker input though, as you will see further on in the project.
 
+During this time i also experimented with autofocussing the user onto a certain part in the page, usually the next step in the flow. Although Q42 wasn't that excited, because they found it too confusing and lacking in context. my teacher Vasillis found it to be quite an interesting idea and convinced me to keep it in for testing.
+
+# Week 4
+
