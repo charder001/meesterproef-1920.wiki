@@ -47,7 +47,7 @@ Using our wireframes and the feedback provided by our employer Q42, we set off a
 
 Our first flow
 ![flow](https://user-images.githubusercontent.com/43436118/86116874-6e03e600-bace-11ea-9b36-85376546c6a1.PNG)
-
+As you can see, we tried to seperate the datepicker into different screens, which we ended up removing because it resulted in too many pages and unnecesary actions.
 
 ![iteratie-leeftijd](https://user-images.githubusercontent.com/43436118/86116901-76f4b780-bace-11ea-89ec-fe8daf8e340b.PNG)
 We tried out filtering ticket options based on age, but ended up scrapping this because there would be too many exceptions.
