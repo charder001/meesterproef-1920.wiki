@@ -22,3 +22,16 @@ We found the way Walibi seperates actions into different pages really inspiring,
 
 Walibi also seperates regular tickets and subscription holders ticket selection, which reduces the amount of options presented to the user at the same time, also a good thing!
 
+
+### Disney
+![Disney](https://user-images.githubusercontent.com/43336468/82891192-9f2c4c00-9f4d-11ea-9fc1-48e1bc21db94.png)
+
+Disney uses a lot of color to convey information. This could be quite efficient at transferring information to the user, but just ends up being cluttered and awfull for people using a screen reader. We think they could have done a lot better here.
+
+
+### Efteling
+![Efteling](https://user-images.githubusercontent.com/43336468/82891194-9fc4e280-9f4d-11ea-8628-267156e6b1c6.png)
+
+The Efteling uses a logical flow by allowing the user to select the amount of tickets first and then the date on which they wish to visit. Because these are displayed on the same page they allow for easy adjustment if a date/ticket combination isn't available but comes with the downside that it doesn't adhere to the "one primary action per screen" principle. 
+
+They also use a nice example of progessive disclosure, showing the times once you select a date and only allowing you to select tickets for <4 year olds when you have selected adult tickets!
