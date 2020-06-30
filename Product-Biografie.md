@@ -62,4 +62,5 @@ During the third week i spent most of my time expanding on what we already had, 
 One of the ways i expanded on what we already had was adding the w3 accessible datepicker
 ![picker](https://user-images.githubusercontent.com/43436118/86117859-123a5c80-bad0-11ea-8b89-49c969ad9d64.PNG)
 
-Adding the w3 accessible datepicker was a huge step forward for us, we figured if something good already exists, why try to reinvent the wheel.
+Adding the w3 accessible datepicker was a huge step forward for us, we figured if something good already exists, why try to reinvent the wheel. The reason this datepicker works so well is that it is fully useable with a keyboard, features excellent roll-over and skip to next/previous month/year buttons. It also features Aria labels to aid screen-reader users. This will not be our only datepicker input though, as you will see further on in the project.
+
